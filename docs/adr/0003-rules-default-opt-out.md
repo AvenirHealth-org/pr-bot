@@ -1,0 +1,3 @@
+# Rules default to opt-out (on), not opt-in (off)
+
+Every Rule — including ones added after launch — is enabled by default for every developer; a developer mutes what they don't want via Slack command. The alternative, opt-in, means nobody gets any notification until they discover the slash command exists, which defeats the point of the seven Rules developers specifically asked for. The risk this trades against is noise: a Rule that turns out chatty annoys everyone by default rather than nobody, which is a stronger forcing function to fix or remove it than if it were quietly optional from birth.
